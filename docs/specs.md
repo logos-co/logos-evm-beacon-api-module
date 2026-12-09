@@ -92,7 +92,7 @@ exclusively through `src/proxy.rs`.
 | Field | Value | Meaning |
 |-------|-------|---------|
 | `name` | `beacon_api_module` | Module id used by `logosctl` / `logoscore` / `lgpm` / callers. |
-| `version` | `0.2.0` | Module version. |
+| `version` | `0.2.1` | Module version. |
 | `description` | *Proxyable, fail-closed Ethereum Beacon API client. Per-chain consensus-layer provider lists with failover; serves the light-client routes the verified proxy reads. socks5h/Tor-ready.* | |
 | `author` | `Logos Core Team` | |
 | `type` | `core` | Headless core service module (no UI). |
@@ -1037,7 +1037,7 @@ pending-call sentinel via completion events so callers receive the JSON string d
 
 | Path | Purpose |
 |------|---------|
-| `metadata.json` | Module identity (`version: "0.2.0"`), `concurrency: "multi"`, `max_workers: 8`, `codegen.rust` trait pointer. |
+| `metadata.json` | Module identity (`version: "0.2.1"`), `concurrency: "multi"`, `max_workers: 8`, `codegen.rust` trait pointer. |
 | `flake.nix` | Nix build via `logos-module-builder.lib.mkLogosModule` (Darwin, Linux, and `x86_64-windows` cross target). |
 | `CMakeLists.txt` | Thin C++ plugin wrapper (`logos_module(NAME beacon_api_module)`). |
 | `README.md` | Concise overview, method summary, `logosctl` quickstart, and trust model notes. |
